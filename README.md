@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi, I’m Daksh Pahwa 👋
 
-<!--
-**dakshpahwa/dakshpahwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA (Artificial Intelligence & Machine Learning) Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I’m a passionate technology enthusiast interested in building real-world applications and solving practical problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🎓 Pursuing BCA with AIML
+ 💻 Learning Full-Stack Web Development
+ 🐍 Exploring Python, AI & Machine Learning
+ 🚀 Building practical projects and improving my development skills
+ 🎯 Interested in internships, freelance opportunities and collaboration
+
+🛠️ Skills & Technologies
+
+ Languages: C, C++, Python, JavaScript
+ Frontend: HTML, CSS, JavaScript
+ Tools: VS Code, Git, GitHub
+ Currently Learning: Full-Stack Development, Data Structures & Algorithms, AI/ML
+
+🚀 Projects
+
+ FixMyPhone: Mobile repair and service website.
+ TripSplit: Python-based expense-sharing application.
+ Interactive Invitation Website: Personalized birthday, anniversary and invitation websites.
+
+📫 Connect With Me
+
+ GitHub: https://github.com/dakshpahwa
+
+⸻
+
+⭐ Always learning, building and growing!
